@@ -1,9 +1,10 @@
 // One-Star Earth: An Alien's Verdict
 // One-star review of Earth, written from the perspective of an alien
-// visitor judging the planet's local transport: it arrives whenever it
-// feels like it, then three arrive at once and none of them stop. The
-// transport is treated here as a hotel amenity that shows up on its
-// own schedule, not on the guest's.
+// visitor judging the planet's advertised sunset view: the promised view
+// turns out to be a brick wall, and the only sunset in the room is a
+// postcard taped to that wall. The sunset is treated here as a hotel
+// amenity that was mis-sold, and the postcard is the deadpan punchline
+// that closes the review, exactly as a one-star verdict should.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -15,6 +16,6 @@ const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? fallbackOut;
 mkdirSync(outDir, { recursive: true });
 
 const entry =
-  "The local transport arrives whenever it feels like it, then three arrive at once and none of them stop. One star; I walked home in the rain.";
+  "The advertised sunset view is a brick wall, and the wall has a postcard of a sunset taped to it. One star; the postcard was the best part of the stay.";
 
 writeFileSync(join(outDir, "entry.txt"), entry, "utf8");
